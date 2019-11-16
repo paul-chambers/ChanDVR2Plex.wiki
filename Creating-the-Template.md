@@ -1,0 +1,1 @@
+The template controls the generated string output by ChanDVR2Plex per source file.
