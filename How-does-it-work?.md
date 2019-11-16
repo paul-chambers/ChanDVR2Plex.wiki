@@ -4,8 +4,16 @@ that particular characters can be mapped to another, or ignored
 completely. For example, upper case characters are mapped to lower case,
 so "UPPER" has the same hash as "upper" or "UpPeR"
 
-ChanDVR2Plex first builds up a list of hashes for the directories
-found in the {destination} directory.
+' ', '.', ''', '-', and '_' are treated as potential separators, and do
+not contribute to the hash.
+
+There are in fact two character maps used for hashing. One for finding
+patterns, and another for looking up parameters. The only difference is
+that the parameter mapping preserves digits, i.e. it doesn't map all
+digits to zero, which is necessary for the pattern mapping.
+
+When it starts, ChanDVR2Plex builds up a list of hashes for the names of
+the directories found in the {destination} directory.
 
 The matching algorithm is not phased by differing case, missing
 apostrophes, presence or absence of a year or country (e.g.
@@ -32,9 +40,7 @@ SnnnnEnn, nXnn, nnXnn and a few less-common variations. We also identify
 nnnn-nn-nn as the pattern for the 'first aired' date for Channels DVR
 recordings, along with nnnn-nn-nn-nnnn for the date recorded.
 
-There are in fact two character maps used for hashing. One for finding
-patterns, and another for looking up parameters. The main difference is
-that the parameter mapping doesn't map all digits to zero.
+
 
 Internally, there are three 'dictionaries' used for searching, each is 
 a simple key-value list, using the hash as the key. The 'main'
