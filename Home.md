@@ -40,8 +40,8 @@ The pattern matching is done in a loose/fuzzy way that would be
 impractical to do in bash script or command-line string manipulation
 tools.
 
-It uses a fundamentally different technique - character-mapped hashing
-- than the usual simple character-by-character string comparison or
+It uses a fundamentally different technique - character-mapped hashing -
+rather than the usual simple character-by-character string comparison or
 regular expression methods.
  
-See "How does it work?" below, if you're curious about the details.
+See "How does it work?", if you're curious about the details.
