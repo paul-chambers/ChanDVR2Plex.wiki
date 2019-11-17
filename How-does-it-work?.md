@@ -35,8 +35,8 @@ matches `marvels`, `swat` or `S.W.A.T` matches `S.W.A.T.`
 All digits are mapped to '0' (though only for the pattern matching), so
 we have a constant hash for patterns like S02E10, S01E05, etc. This
 allows us to easily find the several patterns we're looking for, very
-efficiently. Those patterns are mostly season/episode patterns: SnnEnn,
-SnnnnEnn, nXnn, nnXnn and a few less-common variations. We also identify
+efficiently. Those patterns are mostly season/episode patterns: S_nn_E_nn_,
+S_nnnn_E_nn_, _n_X_nn_, _nn_X_nn_ and a few less-common variations. We also identify
 nnnn-nn-nn as the pattern for the 'first aired' date for Channels DVR
 recordings, along with nnnn-nn-nn-nnnn for the date recorded.
 
