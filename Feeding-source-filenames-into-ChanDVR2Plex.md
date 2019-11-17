@@ -14,7 +14,7 @@ find /home/video/Channels/TV -type f -iname '*.mpg' -links 1 -print0 | chandvr2p
 This finds files in the hierarchy under `/home/video/Channels/TV` with the extension `.mpg` which have only one
 hardlink and passes them, null-terminated, to ChanDVR2Plex, which then would pick up its configuration from the
 config file in `/etc` and/or `~/.config/`, and process each filename using the specified template. The `-x` 
-option to ChanDVR2Plex tells it to eXecute the generated string, by passing it to the shell.
+option to ChanDVR2Plex tells it to e**x**ecute the generated string, by passing it to the shell.
 
 This uses the fact that new recordings have not been hardlinked into the Plex hierarchy yet (i.e. the link count is still 1) to identify and process new recordings.
 
