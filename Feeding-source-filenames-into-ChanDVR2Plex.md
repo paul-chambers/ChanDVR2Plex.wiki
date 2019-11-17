@@ -16,7 +16,7 @@ hardlink and passes them, null-terminated, to ChanDVR2Plex, which then would pic
 config file in `/etc` and/or `~/.config/`, and process each filename using the specified template. The `-x` 
 option to ChanDVR2Plex tells it to eXecute the generated string, by passing it to the shell.
 
-This uses the fact that new recordings have not been hardlinked into the Plex hierarchy yet.
+This uses the fact that new recordings have not been hardlinked into the Plex hierarchy yet (i.e. the link count is still 1) to identify and process new recordings.
 
 This form of invocation is much faster than repeatedly calling ChanDVR2Plex, passing one source file at a time.
 Since ChanDVR2Plex does some processing to set things up before processing the source filename. This is primarily processing the configuration files, then hashing the names of all the directories in `{destination}`. In the vast
