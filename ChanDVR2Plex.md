@@ -1,7 +1,5 @@
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/68d3bc77c19b400693c30f07f6fe0fdf)](https://www.codacy.com/manual/paul-chambers/ChanDVR2Plex?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=paul-chambers/ChanDVR2Plex&amp;utm_campaign=Badge_Grade)
 
-# ChanDVR2Plex
-
 This tool uses some fancy text processing techniques to reformat filename
 into another one. To be useful, this tool needs to be used with other Linux 
 command line tools, e.g. to copy (or hardlink) files to their new location.
